@@ -61,7 +61,7 @@ https://hub.docker.com/r/eduthek1ng/nullboard-app
 
 Os quadros e tarefas são armazenados utilizando o localStorage do navegador. Não é necessário configurar um banco de dados externo.
 
-###Análise e execução original (sem Docker)
+### Análise e execução original (sem Docker)
 
 Inicialmente, foi realizada a análise da aplicação original Nullboard, disponível no GitHub.
 
@@ -100,7 +100,7 @@ Start-Process .\nullboard.html
 
 A aplicação foi executada normalmente e suas funcionalidades foram testadas diretamente no navegador, sem a necessidade de Docker ou de um servidor de aplicação.
 
-###Teste em ambiente independente (Docker)
+### Teste em ambiente independente (Docker)
 
 Nesta etapa, foi utilizada a imagem publicada no Docker Hub para executar o Nullboard em um container independente.
 
